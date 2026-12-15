@@ -4,11 +4,18 @@ Capture the same Unity scene at several resolutions with one keypress. FrameSet 
 
 **Unity 6 · Editor only · PNG and JPG**
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="Documentation~/outputs.png">
+  <img src="Documentation~/preview.gif" alt="FrameSet captures the same cat scene in landscape, square and portrait formats with the C shortcut." width="960">
+</picture>
+
+[View the static preview](Documentation~/outputs.png)
+
 ## Install
 
 Download the repository ZIP, extract it, then open Unity's Package Manager. Choose **Install package from disk** and select `package.json`. Keep the extracted folder in place.
 
-In Package Manager, use **Install package from git URL** with `https://github.com/ozgurmu/frameset.git`. Use only one installation per project. Remove an older Assets/FrameSet copy before switching to UPM. The package declares a dependency on Unity Input System.
+In Package Manager, use **Install package from git URL** with `https://github.com/ozgurmu/frameset.git#v0.2.0`. Use only one installation per project. Remove an older Assets/FrameSet copy before switching to UPM. The package declares a dependency on Unity Input System.
 
 ## Capture a set
 
