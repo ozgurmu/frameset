@@ -1,0 +1,5 @@
+{
+  "name": "FrameSet.Editor",
+  "references": ["Unity.InputSystem"],
+  "includePlatforms": ["Editor"]
+}
